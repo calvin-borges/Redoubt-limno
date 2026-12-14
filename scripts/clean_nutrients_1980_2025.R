@@ -62,7 +62,7 @@ nut.23.24.25<-nut.23.25 %>%
           NO3_N_plus_n02_mg_l=`N+N_ug_L`/1000, #then nitrogen cycle
           NH3_N_mg_l= TA_ug_L/1000,
           UTN_mgl= (TKN_ug_L+ `N+N_ug_L`)/1000,
-          Si_mgl= Rsi_ug_L/1000)  #Silica
+          SiO2_Si_mgl= Rsi_ug_L/1000)  #Silica
 
 #add Day/Month/Year/Depth cols
 nut.23.24.25.transformed<- nut.23.24.25 %>%
@@ -73,7 +73,6 @@ nut.23.24.25.transformed<- nut.23.24.25 %>%
           Depth_m= `Depth(m)`
   )
 str(nut.23.24.25.transformed)
-
 str(nutrients.99.17) #looks good to join 
 
 #combine
@@ -89,7 +88,7 @@ nut.80.96<-
           NO3_N_plus_n02_mg_l=`Nitrate + Nitrite (mg·L-1 as N)`/1000, #then nitrogen cycle
           NH3_N_mg_l= `Ammonia (mg·L-1 as N)`/1000,
           UTN_mgl= (`Total Kjeldahl Nitrogen (mg·L-1 as N)`+ `Nitrate + Nitrite (mg·L-1 as N)`)/1000,
-          Si_mgl= `Reactive Silicon (mg·L-1 as Si)`/1000,#Silica
+          SiO2_Si_mgl= `Reactive Silicon (mg·L-1 as Si)`/1000,#Silica
           Iron_mgl= `Iron (mg·L-1)`/1000,
           Particulate_Carbon_mgl=`Particulate Carbon (mg·L-1 as C)`/1000,
           Mg_mgl= `Magnesium (mg·L-1)`, #note not/1000, datasheet is written as mgL
