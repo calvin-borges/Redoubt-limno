@@ -1,2 +1,3 @@
 # Redoubt-limno
-Initial test to upload and maintain Redoubt Lake limnologic data from 1980 to current. Editing to test commit and pull. Edit a second time.
+12.26 update: I've gone through and uploaded full nutrient, zooplankton, chlorophyll and depth profiles for Redout Lake limno data. 
+IMPORTANT: read individual script files for notes/meta data on .csvs and their issues. I've made quite a few summarizations and transformations that are important to be aware of. There are also a few errors and misrepresentations that I have noted that you need to be aware of if you are using this data. I plan to periodically work at fixing these. calvin borges 12.14.26
